@@ -1,9 +1,15 @@
 {
-  "updated": "2026-12-25T11:18:14Z",
+  "updated": "2026-12-25T19:10:32Z",
   "categories": [
     {
       "name": "AI 科技",
       "items": [
+        {
+          "title": "美國推動AI改稱「超級智慧」，科技巨頭簽署自律安全協議強化模型控制 - 科技產業資訊室",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50d01XSGZsN2dCd3lITXJYbGwzZ0VYaVljZ3k5Rk1CV1pKU2ZjUFBrSGZDQm05ZUxySV81RmE0bzl1Q0Z4aDdPbndUT3kyaExHc3lFengyR2liQQ?oc=5",
+          "source": "Google News",
+          "date": "2026-12-22T08:00:00Z"
+        },
         {
           "title": "NVIDIA、OpenAI、微軟與 Notion 組 AI Agent 互通聯盟！技能、指令與知識庫要能跨平台帶著走 - INSIDE",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWG1ENnE0TmZTYmRJUzUzTUF4bGI4aFQwaUVoQjFEelNzVHdMSmVmSXgzcDI2ei1HNGxxY3ZERm1hU2dTT21HWWtDbVF4Wi0xOExkb3RzSHZGSy01UWMyQW5wUC1VSUE4WG8tME9jeHNzWXFMYjdxSGM5TXhmS0RlOUtOVWpPTnFXQ0hOaWV1YTJuZ1R4Z3NleUkzdmt2bTE2ZFJ3TA?oc=5",
@@ -35,12 +41,6 @@
           "date": "2026-12-05T08:00:00Z"
         },
         {
-          "title": "美國推動AI改稱「超級智慧」，科技巨頭簽署自律安全協議強化模型控制 - 科技產業資訊室",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50d01XSGZsN2dCd3lITXJYbGwzZ0VYaVljZ3k5Rk1CV1pKU2ZjUFBrSGZDQm05ZUxySV81RmE0bzl1Q0Z4aDdPbndUT3kyaExHc3lFengyR2liQQ?oc=5",
-          "source": "Google News",
-          "date": "2026-10-02T05:54:41Z"
-        },
-        {
           "title": "AI算力需求激增 OpenAI擬採購Google AI晶片 - Rti 中央廣播電臺",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52bFpyZDIyV3FxcTN2bTRYSmRHb3RxZnBwYVFydnlfQW0zc0hmam8wSzdKMTF5ZnJUUXVOaFh1YjgxSTF6OWZBQlhDYzEtdFd1SXJYal93WQ?oc=5",
           "source": "Google News",
@@ -65,6 +65,12 @@
           "date": "2026-07-30T07:00:00Z"
         },
         {
+          "title": "AI 開發者必備神器 CC Switch：統一管理 Claude、Gemini 與本地大模型 API 的終極調度中心｜Josh - 方格子 - vocus.cc",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yVUZnMXcwZzJxVE1PQ05VWWQyRlBFV000dlctZzg4aXNSa2pTR0dURTkxNlA2OEpMd0NmS1RpU1lQUG41MHdidmM5ODRCTGhuQnhDc21TR3Q1UVB1a1HSAWNBVV95cUxNUEhQTk03MjhtWGIxMGpsa2g2bEl0NkxuZHBLalg1OGJLVms0cm1SZ2pwcmZOZ0VsSXh2M3RtcHpfdVhUN01yaGFiTm1fdk81bFBnS3JPamtxQjFyb0JCOW9IUU0?oc=5",
+          "source": "Google News",
+          "date": "2026-09-18T07:00:00Z"
+        },
+        {
           "title": "Anthropic Claude 全面解析：模型費用、功能與 ChatGPT、Gemini 大比拚 - 商傳媒 - SUN MEDIA",
           "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNWTd2N3NvbVRKMU9tVHFsUC1sNjhqUk1oZzRqMy1iZjNYV0Y4QjI2djRVNWNVR3RpUjI5X1JUTk9YMnZ6Q0lMZ01yXzRjbDFtTDM1cE1SalNtWVZIUld2X2pUcWQzVnBPTDZLQmVkV3dwM1dFYncwUy1IQ0UwTHlqYlBhT2t2eGU5OVNrempBUjZuVWZjeGg1STJrczFEOTlpUzQ4OGRJQkkzTERqTjk0VGNLcWtwQWNZM3R4VHYyNlZjdlFOU0NQOHNnQ1FSMVI0djczeE1wWmdZYV9SNkVlVU91LV96X0x0SFZSc0lJVVNwRnFmbGt5X2lybmZXUGtaRHAta1plZ1EyTFMwanVMRC1ncUJsNUFfNUFldXltd3N6bUJLbGxoT3cyQnBfOWxNMXo2VjNiUEpXMXp0Y1dKM2EtNFFKTDBfUzVKU2xfemZieklrdDdDOHRDcGI?oc=5",
           "source": "Google News",
@@ -83,22 +89,16 @@
           "date": "2026-10-16T07:00:00Z"
         },
         {
-          "title": "AI排名大洗牌！Gemini、Claude強勢崛起 a16z揭5大變局：「這」才是最後贏家！ - 工商時報",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04ZlZkb0hoMldfMDRjTzhQRXZqNWdnOHBoanh2Tm95c2hxTG1MTWVxaWFTdGgwOTluT2YyNUlDNDRFUEVhWlB6b25xM2ZteDRzZHVSN1N2azVhUVpyYUJB?oc=5",
-          "source": "Google News",
-          "date": "2026-03-15T07:00:00Z"
-        },
-        {
           "title": "台灣不硬拚「兆級大模型」！林宜敬端出SLM路線：雅婷智慧基本評測全球第4、亞太智能機器金融模型全球第1 下一步要把「台灣AI」做成產業 - 放言Fount Media",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uZ1lkNFJ2Q2FFc3BpVXk5V0w5NWR5WHZBeE9hejdlek1YRUpsNjJrRFlzLVRBOURsRkw0RURjRWJESG0yT3JwWXR3andweEFsa2c?oc=5",
           "source": "Google News",
           "date": "2026-09-06T07:00:00Z"
         },
         {
-          "title": "Anthropic的Claude強到嚇趴IBM！怎麼用？ - 遠見雜誌",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XX2xpNDZZelRvQzk0T3ZwaGg5bE53c0ExdDBSWFpxeVB1UmJqSF9Ub28tMTlycEE2eDZHZ0tUbE5QUWxaU01FS09TaXpYdw?oc=5",
+          "title": "AI排名大洗牌！Gemini、Claude強勢崛起 a16z揭5大變局：「這」才是最後贏家！ - 工商時報",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04ZlZkb0hoMldfMDRjTzhQRXZqNWdnOHBoanh2Tm95c2hxTG1MTWVxaWFTdGgwOTluT2YyNUlDNDRFUEVhWlB6b25xM2ZteDRzZHVSN1N2azVhUVpyYUJB?oc=5",
           "source": "Google News",
-          "date": "2026-02-24T08:00:00Z"
+          "date": "2026-03-15T07:00:00Z"
         },
         {
           "title": "SpaceX傳砸2500億美元買輝達晶片！從「算力荒」到「天際線」 馬斯克、黃仁勳牽動台廠5大投資賽道 - 財訊",
@@ -107,10 +107,22 @@
           "date": "2026-12-25T05:10:30Z"
         },
         {
+          "title": "美中 AI 晶片禁令：黃仁勳vs前白宮顧問，誰的看法更正確？ - vocus.cc",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vQk0yQ1RuMWh1MXdlNHVCYUZRVFNGc0swWnVPUHBxN0F6Q3JzbWRSQVFHajhVY09UYWdKNUZoZWJqZnNGNEFKdkFLcGNlNEZJeWZYcjZ0TUR0YXoycGfSAWNBVV95cUxPNXhQanlqS2RaSEx1c2diWWx1Q0M3X2tVcjljNEhLXzRUR04xcXA4Yml4Qjk4d2JuRWx5c1ZvZWtWSk1HRjQ5eWw5blRkRjBJakdZeGNYazlhQmwtYzhZWVI0cm8?oc=5",
+          "source": "Google News",
+          "date": "2026-12-25T15:26:25Z"
+        },
+        {
           "title": "美國成為中國AI算力中心！ - 鉅亨號",
           "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1wOExITXpneWVRWVVvYk1veXpOdnNYa0xLS1hmdld4UDBZQWJXUXNBTm84UTN3T0N2WHlpRXNmRmJsNXNpaC1vMQ?oc=5",
           "source": "Google News",
           "date": "2026-12-24T23:50:00Z"
+        },
+        {
+          "title": "中國13％海外AI算力恐遭切斷！美國這項新禁令即將出爐 甲骨文、阿里巴巴全被點名 - Yahoo股市",
+          "link": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxQOTlBQUxUZmdMOUtjcHVfZDhDaUpNOHk0UFU5ZXpFMEhfRVQ3cV9lSENacGgwTVFUbzdKWHNZN3JFUUotVEY2WkpRLXBFNnA5algzbnU3bC1zZGJtZE9jcGZnU1l6UllTRktaTVpZMHZRRUxHbzlOalk0aVNyd0Z2M3hoZmpUN1NSN3BqYk5lTXNYMzVMYTBHbllpc3VJYS0zaUNGX3dNTmZBbkhrUzVONWdLTlFINnIxXzR2Z2FkdS1zTHctWlhNMGcwRW83LXBlUEtFMW1UeTF5TG1pODZJVU5rS0NWSFpBT0NTT3RnN0xLWjBNTzdWWllYSW1tc2RNQUdOSXFPUnNSb3hYb0VUQjg4Yms1VGN6WDZBQ0w1eUJqTnY1Z2hhZWhWb0RVNV9ueTk0UzZhYUVmUmhYNFJoTTJ0TUdOUFFNeHdxR0k2SUt4QjRPbEpCQmIwa01BR3JxY3ZmQkJBelhjSzI3bk8tWURTczJvRGVzSjBWbmJlZlVxTGZoYUVaMU8zY0h2STZLRG5VX3dIZ0lXU3hVLUdQZ24wSkJ6WXYwZHVZa3hWUFdxMmNmZy1halpJSlltVFhrbkR1VHluTXc3WjdVaXBkaThUOThNc1ZseEhhbzVmQ2JIeFpiUnc?oc=5",
+          "source": "Google News",
+          "date": "2026-12-22T04:03:23Z"
         },
         {
           "title": "美國擴大晶片出口管制，輝達中國業務添變數 - TechNews 科技新報",
@@ -128,25 +140,19 @@
           "title": "蔡明芳專欄》「出口管制現代化法案」對半導體廠商的影響大 | 中央廣播電臺 - LINE TODAY",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lNi1fVFJjZUJFSDRJd2ZRMHprOWo2ODJNOHAwc0ZkOERoRkcxQWVCdl9kMkE3RFF0b1FzV3hjLWdLYUZ0WlgzVlA0YmNlRlMwR3daV2VB?oc=5",
           "source": "Google News",
-          "date": "2026-12-25T08:49:29Z"
+          "date": "2026-12-25T08:24:22Z"
         },
         {
-          "title": "美AI晶片出口管制 波及企業融資 - 經濟日報",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4SDFMLXlUVE1fY2dCTUtIZVdmNFMwQ1laT1ExVm5PdjNSVXFXank2Q2dpWkJQdmlCMGRBUTVsT3lxTl84LXJmSG5EWXBCUEhGSFFtYjloemR1d9IBX0FVX3lxTE85RVJDSWVSYWM4M0UtVWJtQWtNdjV5SGhHRmhUUVhEdUJyMzJFQzJuSU9hQUhtZ0pkeUV2eXlpTFV1M0pfTm5SelhRcFhpZ1IxRDl6R2QyNEo1RHBZcFo0?oc=5",
+          "title": "美國眾院通過AI晶片出口管制案，將送交川普簽署 - iThome",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1UMFZXRHNHUXR5WC12ODltZk9XSHlqRFNoem1rUjM3dmZyYzFoVjQxdDNGbjZkMzFNTmFnY3hQLVVUX1NWMzFyZ1ZVUXQ4Zw?oc=5",
           "source": "Google News",
-          "date": "2026-12-24T19:48:26Z"
+          "date": "2026-12-23T01:13:04Z"
         },
         {
-          "title": "AI算力大戰燒到電網與社區：紐約祭全美最嚴禁令，資料中心產業被迫大改造 - 美股放大鏡",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTFQ3eWNkYUV2amRxVERVYjAwZFNFYXRQMndQMDRjUVphWC1UQlZzZUhiQVVWeXNvZUxQOGpHTVJlbzZzQkstajZhTmVWMnRNN2M3cUFWQTBQVkExZlJVMk84elZzcy1DaFhnbUo0aXRha2N3WHlkc2hnck9tcUVOZzhBZG01MW9pNzk0ZmVLekJoVXlp?oc=5",
-          "source": "Google News",
-          "date": "2026-12-24T21:00:23Z"
-        },
-        {
-          "title": "中國13％海外AI算力恐遭切斷！美國這項新禁令即將出爐 甲骨文、阿里巴巴全被點名 - Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxQOTlBQUxUZmdMOUtjcHVfZDhDaUpNOHk0UFU5ZXpFMEhfRVQ3cV9lSENacGgwTVFUbzdKWHNZN3JFUUotVEY2WkpRLXBFNnA5algzbnU3bC1zZGJtZE9jcGZnU1l6UllTRktaTVpZMHZRRUxHbzlOalk0aVNyd0Z2M3hoZmpUN1NSN3BqYk5lTXNYMzVMYTBHbllpc3VJYS0zaUNGX3dNTmZBbkhrUzVONWdLTlFINnIxXzR2Z2FkdS1zTHctWlhNMGcwRW83LXBlUEtFMW1UeTF5TG1pODZJVU5rS0NWSFpBT0NTT3RnN0xLWjBNTzdWWllYSW1tc2RNQUdOSXFPUnNSb3hYb0VUQjg4Yms1VGN6WDZBQ0w1eUJqTnY1Z2hhZWhWb0RVNV9ueTk0UzZhYUVmUmhYNFJoTTJ0TUdOUFFNeHdxR0k2SUt4QjRPbEpCQmIwa01BR3JxY3ZmQkJBelhjSzI3bk8tWURTczJvRGVzSjBWbmJlZlVxTGZoYUVaMU8zY0h2STZLRG5VX3dIZ0lXU3hVLUdQZ24wSkJ6WXYwZHVZa3hWUFdxMmNmZy1halpJSlltVFhrbkR1VHluTXc3WjdVaXBkaThUOThNc1ZseEhhbzVmQ2JIeFpiUnc?oc=5",
-          "source": "Google News",
-          "date": "2026-12-22T04:03:23Z"
+          "title": "China warns of global economic chaos over US chip law",
+          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC 科技",
+          "date": "2026-12-25T14:01:20Z"
         },
         {
           "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -191,12 +197,6 @@
           "date": "2026-12-22T11:56:42Z"
         },
         {
-          "title": "US passes bill to ban prediction market bets on death and war",
-          "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC 科技",
-          "date": "2026-12-22T02:55:57Z"
-        },
-        {
           "title": "OpenAI, NVIDIA & Microsoft: AI Magazine's Year In Covers - AI Magazine",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFgzRmdHMjJXT2dGOHJfS014YllJS0pNMVVkbFBOZGF0b3JZaFFiNDRQVVBoWWF2aVVYd1RMZG1mLUZLSlpJenhHYkFBNER4QmhXdFlfNlAwZkxfdEJkMW5DUDZiMmVuSXRNUGp6U3g0WXNNVVdySUdWT09McFNaSHJycFdURGl2MjMwWkxxNnZ3MjN4SXktNUl4MjU0b3U3SVotbl8zQXZwOGM2REZN?oc=5",
           "source": "Google News EN",
@@ -233,16 +233,16 @@
           "date": "2026-12-21T13:26:09Z"
         },
         {
+          "title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium - SiliconANGLE",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdWp5djk5MFQwREJlaHBTUkJnZnlmRXRnZXdBSk00SHY0RExsTnA3SFNPSDBnS3U1NWhqWFJGOTZ0Y2czX0ExelcwTnBna2JvenhGbVVHWVprVU01eERqeHdpUU9ucXJsRXlYamNBNVRzczZjd1MxanlNSXc2YnJJODlLOXdpZURYdjNiWWJ6WHBYOUlmc2lNY0VUZlEzTUNCZ3hKZ25ZUkdadXdBc3NtbXpn?oc=5",
+          "source": "Google News EN",
+          "date": "2026-12-07T08:00:00Z"
+        },
+        {
           "title": "OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development' — AMD and Epic Games among first customers using new GPT-Ada model - Tom's Hardware",
           "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQQTdNU19mRDhVT1Iwdm1rWFBTNnZwODNVRGRpc1VHMm5iM1l4azhBempmajA3azZLb19OcmVBYmlBZGNwTjZYVXNrcnZyQi14QlYzU29CS3drTkZjLXJIV2RLZVl2MHZqUTg0akREaWQ4bm1XYUF6d1EzaUR6elR0SktFcFlfanZJU2VQU2QxS2NlNW9Ed01OQlktTXFnaEp2OEpLRC1EWEtHaHltTklMcXBmR3lhN0tVOHM5LV93bzVjVDFlSUxEb29rRkY5RVpoZXpJSm0tN19ESnZNa1ZJNFZNeUpxbzViRnhHdGUwTEdBd2lGeEdXSHFTQlpJVjVERXlJNkttSHZaSEdQRlFiMU1UNHpzNjYzRU11c0pEdFRfVVhhOFBBai1MN0h6a0psSUVCM1V2Mjl2c2ZyTjUtOTFkMGhaeml6?oc=5",
           "source": "Google News EN",
           "date": "2026-12-21T20:00:00Z"
-        },
-        {
-          "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans - AP News",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYUxhLVdBbnNZazliUHNtNzZjRmNITzFRTzZ2SXlPQWhKQnM4VVNNejUyZzVFVUNYXzRmM3I0MlAwaG1tLUJuTlBRWE9zbzJsUG9SVXM5VjRnakZYMGE0UEtoaWEza25UaU9aRDRGckozTFVNRlhuMmVCNXRSaE8tVDg3ZHZOVGpDZS0zMHdENnBtLWpMMG5vUg?oc=5",
-          "source": "Google News EN",
-          "date": "2026-12-22T12:32:00Z"
         }
       ]
     },
@@ -328,6 +328,12 @@
           "date": "2025-12-24T08:00:00Z"
         },
         {
+          "title": "台海戰爭緊迫感浮現 「終局意識」正在台灣發酵 - 香港01",
+          "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxOb1FseENJeEd2dXdzQnlyNEl0c1RqSUUwbWZjYXhCeWlqc0o0V21uc1E5U213UXpyZHBUOHN6VmthR1VqcDlvVFFGeEhPNHduZGt0YVl5cnBZUm4tNkpzZzJmc2wzeEZ3c2doYk84OVJsRWlORDJ3aUQ3dnFGV1FCMTNNazNWRlBtdnlKSUxRY0tuT3hrMlZHbDZQa24tcUlkRGJxLVh3TWppM0VEQmJnSVN0LWt6SlpZY2QtVVRUT2xZRTBoMFRkV2tOWC03WW16bUR5Tk5yYnRSUXNMYWxaTHgzZk9LeVZfNEd0V1luZzJDOTdvUlFxTHBUMDdOQzduT0cxM2Nwa1pKbDAwYlpfb3l2Q3dYZW1HbHh6b0FjWlNWbjRGU1dLVGxWV0doMWFtWkw4SHZJSmxwYUV3Uk1HcWZPTHEyYXlrMzQyaDl3UURDZ1ZYU1hYSjA4T2lGZ01SaFVtdEFrLUlDVTMtM0VERXRTNV9iRm9sWEFpWUJocXh2dEZfM3RCQWFTM1dWSFpjZjJXN1RsSUV0SFV0WjA3TkQ5R0x1SzZwRGpmM3RFZw?oc=5",
+          "source": "Google News",
+          "date": "2022-09-22T07:00:00Z"
+        },
+        {
           "title": "談中共對台3大軍事行動 國防大學教授：解放軍已做好武統準備 - 自由時報",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VU2hBZlRMWWFqSGl4YVB0QkhXSE96QWtOY3JBTFVYVlZsZC1DeGpFUkE0dWh3XzZwUmJpek00Uk9maUlKSmh1SDRoa1pWQkdWT1VoYm9GdC1nWklPUFBkSEZqanRRcDJPY1HSAW9BVV95cUxOTWxOZzQ0ZWRxWFV1M05QYnY3TkZRU1B5Slk4Rksxdy1sdUVNbzlEVy1EV3RfckZfcnFTLThMZUtKdnFISEh2Y2p4TUxoWWtpc1dkeGpMLVFxU2xpNC1xbWU2LTJ3ZXhfOFdxRDhJMkU?oc=5",
           "source": "Google News",
@@ -340,16 +346,10 @@
           "date": "2026-09-07T07:00:00Z"
         },
         {
-          "title": "客座評論：北京最新軍演，台灣不能輕忽 - dw.com",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOVkl1ZXhDc1pOTlUycEdBZlVFQkFqcC1HMVpqNDF0Yk9tc043S05vZnNfS1BEbExaT2JUZnd2WXhncXg1ZmpOM3dJbUF5aEI3eU9IMDdCUzV3MzhTVDI2Y1I3bkNZVEkwcjVON2V4RTVuRmNiV3ZaVlBiOGQ3VVMzcWMxdmRoazlZX3ltWVN5QmI1TXZzai1rSnN2TXVnWjd4UU5TdkpZb3dtWVl5M0dSWjZYeXR2NEgwQmJCendOc1p1ZmFDWnIwVk1KMnVoTm14S2w1UVNGcC10WWp6dlZycF9MUmhXYVdjZFBIbE1MOHl0NjdiWjFMYVBQdEh6RDlvRkh1dFprNGs4SUZid2g00gGPAkFVX3lxTE9EaW5yTll5b0laeWtiS2MxbFFpWDdHSXV0R2kyUjVPZ2drb2dQZlFjc3FYRTktVzc2NURkTkk5bVMzU2l2T1J1REFIcWEtcWlGRzFRbnpTVkoyVGE3UFpZRWpDS1dXSW82LXY0MlZ3REcySFZja3NiZ3dvWHFCdmNvNzlvWmJFZmk5Tnp5NjlENHkwVTJxbVNsN1lILVpUVy1DNkIzcVZ6VmVGd0lZSEczUmNDY1NMZEo0RWcxUWVtMHIyVW1LVlNqNV9ZUkJrdHgyY1Rad3dXTzA1T3pmU1lFMm5YZ3NaRnM5ck5NZHZMR2JIeXV0UDBBRGxNem5jLXl1NGw2M29hY2VhTmg5b3c?oc=5",
+          "title": "美301關稅瞄準14經濟體！中國最慘恐被課40% 還可疊加徵收 - TVBS新聞",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OTnBmR2pyVWExazZhWGxJMWFuRzJ0dnJva1hmZi1UQjNwVWJYRXJ3cVE3cnZqM0RKMzlDVTYyT2FELUdFamdsRHIyM3JSdzg?oc=5",
           "source": "Google News",
-          "date": "2026-01-06T08:00:00Z"
-        },
-        {
-          "title": "「八年貿易戰」後特朗普再訪華：打破舊平衡，還是重構新底線？ - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UVEtnZGtEalpNR2xSb0pNZFU3WG8tQ2NmWThMU29iUEdBNnpNdXN5aU9nSVJvdHlvWWJxUEc0UlJTOTM0R2llVkYtdGd4SC1PWl85cUZfSlFxYmVHbl94Njl3SGkzd9IBa0FVX3lxTE5qenJnUGxKN2dvb05qSjF4dmlPQ3lWRGdpbkZqZy1BMGZfM2Fia0stZE9WTkRHZnZQNkpqczRsQ0RBZ19vZGl0Y1dRTVA5Z3JfYzZ3RExFTF9kdGdfcjREcEdFUDc3cHl2NHNz?oc=5",
-          "source": "Google News",
-          "date": "2026-05-12T07:00:00Z"
+          "date": "2026-11-27T08:00:00Z"
         },
         {
           "title": "川習二會本周華府登場！關稅休戰可望延長 AI安全與300億美元降稅成重頭戲 - 鉅亨網",
@@ -358,34 +358,28 @@
           "date": "2026-09-22T07:00:00Z"
         },
         {
-          "title": "激烈競爭一次看！路透：川普正重啟中美貿易戰 - 自由財經",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DWlZPYkVNR3dNLVhqNFV4WFpkSEdHdDVleXFIbDZpSmFxS3dGbXEwVDB5TFl5b1dYc1VvLW5WVHVGeG5Qb1B3ZHVFbzlZVVVjMnYwUXcwQy1NQnY2UWRr0gFkQVVfeXFMUGF3UDVoUF82M0FQNGtUYXNGV0duQVNMdzdNWW9keVBFRGhzbnVzMU1ZYzlSQWRjRm8ybWVYS0o4c2xpeVNsMEhqSFZJck5zQXQwS3hfeWk3clFmMUV1cjBBeG1xOA?oc=5",
-          "source": "Google News",
-          "date": "2026-05-07T07:00:00Z"
-        },
-        {
-          "title": "專題》2025 美中貿易戰總整理：從關稅狂飆、科技鎖喉到握手言和 - TechNews 科技新報",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DaDNvbC03bjBQSjlabUFMZGpWU3Zfa2JhMlVwOHRFUTRLN09tVzEtX09qel9jdE1wU3VIc1o4b2VvTXFYMHA2Z2xyYzg4aTFUNnpCcTBiSTdEV1RBdlpxZ1pUS1Utd2xVZHI0RWdHX2Y?oc=5",
-          "source": "Google News",
-          "date": "2026-01-20T08:00:00Z"
-        },
-        {
-          "title": "美301關稅瞄準14經濟體！中國最慘恐被課40% 還可疊加徵收 - TVBS新聞",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OTnBmR2pyVWExazZhWGxJMWFuRzJ0dnJva1hmZi1UQjNwVWJYRXJ3cVE3cnZqM0RKMzlDVTYyT2FELUdFamdsRHIyM3JSdzg?oc=5",
-          "source": "Google News",
-          "date": "2026-11-27T08:00:00Z"
-        },
-        {
           "title": "經濟D-Day｜特朗普極限施壓伊朗：中美再爆貿易戰的前奏？ - 香港01",
           "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQVHE5b2Z2V0hERXNOVnZfYXR1TzU3ZkdCYS0zb1dEbkIycjN3VGt0bnIzQW5hakFFRjFQbG9hZFlYNFl0N3FydEFGQmNXeU1uTV80VExVOHVRS1RDc2t1aVdQNk1wcTJXb0t0TXY3MDR6VHk3YjZrdFRvcTlud0F4T2EwVVpGYk5GdFVzWTdaT1JxRzhqdFpwdDR3TlVzMWo3cjJVaEhDTTl0d1JZXzF4TndxeENnVUpBbEFicjBVd1pYZHZYWjcxc1dzU2hXa0tvTEdvZlg2SmZWT1Q3ODh0d05ibXNYLUYtTTdYakxRX2VNN2dNRzFqWDIwSVRJNXBGbktVZFB4TjIxQ29CRUYxQ1BOVVR0b2RfRlM1Sk9YQ0ZWUVdYbUY0eEd6U1p4VVBXdk1fcDdWend4Ti1zRmZIaXVnV2pSNmdGSXNwdUd3Z1JYaF9nRkl0bHJRek9PWjFTNWt4ZHNmSk55NVl2bW1HOHI5SG1FcnZwaVdZ?oc=5",
           "source": "Google News",
           "date": "2026-08-25T07:00:00Z"
         },
         {
-          "title": "學者：301條款可限制進口 懲罰關稅無上限 - UDN",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAyMlJscThYNHh6aVJWVVJYSmhJX1dXaHVBVHFXSGhaN0JCMkdaUVRiRlhUYXBpVTZoREU4dkw1UW9qd2RzNGpSRVZFRHRkNm5qX2lJ0gFYQVVfeXFMUEU4Ym1RSkc4LURvTXA5d09JZzdrZlVyWjZPX3pqcDByaFFCSFV0VmZJNi0yY3dZQVVLbzRPdkpYbEczVWw2cWI1ZU5nTmYzNHNIMm9WZ25KeA?oc=5",
+          "title": "特習會前瞻：貿易戰休戰料延期 AI成談判焦點 - Singtaousa",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUWNEOGFJVDIwUG1XdjZlTWc1ZnlFdXh2RExEcW9jNzJwOVpTbU14cXdTdmxwVUNrUTZ4TF9sRm9rTTNKUHpzMHEyV1F6aHVYaVdlWkVCOGYxbWJIUl9SMmVHa0Z3QVRnSmJYT2hVTm9rRzJ4a2VxWlkwa1ZkQUxzT09wSGd2d19aUnlDa2xn?oc=5",
           "source": "Google News",
-          "date": "2026-03-13T07:00:00Z"
+          "date": "2026-09-21T07:00:00Z"
+        },
+        {
+          "title": "中美轟轟烈烈互相制裁 習特會前誰給誰的下馬威？ - 香港01",
+          "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNTzR2OXlyeUE4M09fRURNRHk2ejUzd0NlbjhuMFp1VllhVE9XM05CTlg2SDc5VE5vc2NRazRMZWVpb19PRjUxRUwyVVEzVVZtb3J4d05DamRQT2tKQ0lhalhpUGhTTm02TUNWLWdnTXBqeTFDNUVPT2UyMzRqQzcxT19iTGotYW01RWEzVjI0MF9mQkM5Nmxlc1dHYWtmM3k1akVuVTF6R283NkZlZjJldmF5MDJ2SHBnQ0NVN3h0MC1CQ0xYckFseEdkTjBBUk9iMm9KV0swT3dsR3oxNVZnRzZFa0pBaG5ab015TWxYWWYxRlR4VmJnQjhVTlhUcnVyRmVSU1NmUS12ai1ucWRqN3JWRy1pQmNtVF93Y3Y4X0liTUZ1aHJBOGVBVWY1M2pxTHZCRm9uSHFpejc5RHJJSms1emRpTW9YQUdFeENkZHRQVTllSmVSYVJpTjRqTjBjOFFKUUd3aURsU3Bza25LZGJPcw?oc=5",
+          "source": "Google News",
+          "date": "2026-08-06T07:00:00Z"
+        },
+        {
+          "title": "「八年貿易戰」後特朗普再訪華：打破舊平衡，還是重構新底線？ - BBC",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UVEtnZGtEalpNR2xSb0pNZFU3WG8tQ2NmWThMU29iUEdBNnpNdXN5aU9nSVJvdHlvWWJxUEc0UlJTOTM0R2llVkYtdGd4SC1PWl85cUZfSlFxYmVHbl94Njl3SGkzd9IBa0FVX3lxTE5qenJnUGxKN2dvb05qSjF4dmlPQ3lWRGdpbkZqZy1BMGZfM2Fia0stZE9WTkRHZnZQNkpqczRsQ0RBZ19vZGl0Y1dRTVA5Z3JfYzZ3RExFTF9kdGdfcjREcEdFUDc3cHl2NHNz?oc=5",
+          "source": "Google News",
+          "date": "2026-05-12T07:00:00Z"
         },
         {
           "title": "美中貿易戰就是「科技戰」，朱敬一：更是場「價值選擇」的戰爭 - 報導者The Reporter",
@@ -394,16 +388,16 @@
           "date": "2023-07-26T07:00:00Z"
         },
         {
+          "title": "激烈競爭一次看！路透：川普正重啟中美貿易戰 - 自由財經",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DWlZPYkVNR3dNLVhqNFV4WFpkSEdHdDVleXFIbDZpSmFxS3dGbXEwVDB5TFl5b1dYc1VvLW5WVHVGeG5Qb1B3ZHVFbzlZVVVjMnYwUXcwQy1NQnY2UWRr0gFkQVVfeXFMUGF3UDVoUF82M0FQNGtUYXNGV0duQVNMdzdNWW9keVBFRGhzbnVzMU1ZYzlSQWRjRm8ybWVYS0o4c2xpeVNsMEhqSFZJck5zQXQwS3hfeWk3clFmMUV1cjBBeG1xOA?oc=5",
+          "source": "Google News",
+          "date": "2026-05-07T07:00:00Z"
+        },
+        {
           "title": "中國遊客微信談「海參崴是中國領土」遭俄羅斯罰款：一座城市的歷史與現實",
           "link": "https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad?at_medium=RSS&at_campaign=rss",
           "source": "BBC 中文",
           "date": "2026-12-25T10:08:52Z"
-        },
-        {
-          "title": "平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動",
-          "link": "https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad?at_medium=RSS&at_campaign=rss",
-          "source": "BBC 中文",
-          "date": "2026-12-25T07:43:37Z"
         },
         {
           "title": "中國追查富豪離岸信託：錢轉到海外，還安全嗎？",
@@ -412,10 +406,28 @@
           "date": "2026-12-25T07:16:18Z"
         },
         {
+          "title": "平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動",
+          "link": "https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad?at_medium=RSS&at_campaign=rss",
+          "source": "BBC 中文",
+          "date": "2026-12-25T07:43:37Z"
+        },
+        {
           "title": "上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？",
           "link": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad?at_medium=RSS&at_campaign=rss",
           "source": "BBC 中文",
           "date": "2026-12-25T02:51:25Z"
+        },
+        {
+          "title": "英王聖誕文告談 AI：科技絕不能掩蓋人性光輝",
+          "link": "https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad?at_medium=RSS&at_campaign=rss",
+          "source": "BBC 中文",
+          "date": "2026-12-25T17:09:33Z"
+        },
+        {
+          "title": "「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
+          "link": "https://www.bbc.com/zhongwen/articles/cw1mml1m0yedo/trad?at_medium=RSS&at_campaign=rss",
+          "source": "BBC 中文",
+          "date": "2026-12-25T12:39:59Z"
         },
         {
           "title": "既非白金漢宮也非溫莎堡 英王聖誕文告為何移師海格羅夫莊園？",
@@ -424,22 +436,10 @@
           "date": "2026-12-25T08:26:49Z"
         },
         {
-          "title": "「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
-          "link": "https://www.bbc.com/zhongwen/articles/cw1mml1m0yedo/trad?at_medium=RSS&at_campaign=rss",
-          "source": "BBC 中文",
-          "date": "2026-12-25T06:07:35Z"
-        },
-        {
           "title": "荷蘭法院宣布禁售Meta智慧眼鏡",
           "link": "https://www.bbc.com/zhongwen/articles/c64ggpg427nro/trad?at_medium=RSS&at_campaign=rss",
           "source": "BBC 中文",
           "date": "2026-12-25T09:56:28Z"
-        },
-        {
-          "title": "國際太空站「棘手」連接器中斷了平安夜的太空漫步",
-          "link": "https://www.bbc.com/zhongwen/articles/cr933qekv77wo/trad?at_medium=RSS&at_campaign=rss",
-          "source": "BBC 中文",
-          "date": "2026-12-25T04:22:15Z"
         },
         {
           "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions - NPR",
@@ -466,22 +466,22 @@
           "date": "2026-12-21T16:52:39Z"
         },
         {
-          "title": "Steadying the Great Ship: Can Xi and Trump Keep the China-US Ties Afloat? - The Tanzania Times",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObmFGR2ZIeWt0LTRLMDY5MUJLMllFeGFLV053U3VxejQ2dEVYa2xvT1hkMXMtUDdvajNxaDRKdlVpS09BaXV0U3hTRWlULW82RlBKcnVNNy1iT05oTUNSZ1NodklYOUNIQmd0bG0zSkJpSVNRVFlsbjRUNkhmLVh4eHBOQXJGWE51VWNQVXp3RVd1RzU0Z0s0alI4ckl6cm8?oc=5",
-          "source": "Google News EN",
-          "date": "2026-12-24T18:37:15Z"
-        },
-        {
           "title": "Slip or signal to Xi? Trump’s ‘made in China’ chips remark unsettles Taipei - South China Morning Post",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX2R0YlRadXRuc0JsODNZX2I2WU9uaG9id0NtNDlmR1lxRFdNcVlGektKcUJ5UUMwdHRFbUU1b1VRY2lBWGhRTFVJMS1xUnN4alctSnIzYUJaMVJnZTFjdkxING5DSHlqMWFsZzBoaXI3MC1TOGhpbjBCSFNJSHg1VHBCeTd1WWNFNmJ5UkV6dmhDOWRZRTE0WnZaUjlBWFZFa1dUdDNzcl92V3VGTTZXX1pOTHVyNEVmM1ZXVnBLa3dGYXRIUzVmR9IByAFBVV95cUxOamVuNnZTX2ZBNWtBNlo0LWVnaHJiay1wQjZwUEs1U1YwSXI1NnJiUHNSVzE4cFhhNEppcXh0VnJxZVZXVFFaeDZFZ05vSWlHcDdjcmtoWUdtWE9rWW8tUld0d2pNVExlNTM4b2VKZkxWWWphdWNPUi16WHpteUJlRURrejYzbThxREh4Y0NvcElCeGxuVTJEY2EwekNCV0VZdTJ5NzlJaTVYdmNRTWIwZGR5NmE3RzQ3YzE1UEd6aDF2Q01iWmdIcA?oc=5",
           "source": "Google News EN",
           "date": "2026-12-21T10:00:08Z"
         },
         {
-          "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan - The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2c1dl9kUUt6NUlSNlM1ckMySzg5bFlseFdHVW1pLVZTVTYxblVGMDVTTnJienp3cE85d1R4UWViSUtVNGt4NWVMaXZ1SEtzcEtVZ2VIUXJEbjlwMm9MbF93NEJ1OWtiOFhoVGJBYVExRm80N1VNYUhuYURuTENDc1hoQ3I1YUF1Ym1zMXVwMmxfR0JmMGJPMmFncw?oc=5",
+          "title": "China's Xi says US should do 'right thing' on Taiwan to avoid setbacks in relations - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcEdkaW85aF8zYUdyVGZ2U3NuYU9ZQm1wX1F3d1l3eW1STEgyVGt4aWJUUEU2eW9VMUJBaG5vWlRCNGZBd3U3N1lhZ2lWQ0lTVUVIX3JhbTN2OHl5XzNUY3ZRTm9MRmo3eGdHWFk5SlpjbVAtZ2Y4WVh3RXZMYmZ6VjY2bUF0TmNDVVBCMU5mNDJ3WUU1anY1VzQtSGpDU2pCa3c2T2gwX1A2YWFJWVNHNUpmRFd5bVhYTm1F?oc=5",
           "source": "Google News EN",
-          "date": "2026-12-18T21:12:00Z"
+          "date": "2026-11-19T08:00:00Z"
+        },
+        {
+          "title": "Steadying the Great Ship: Can Xi and Trump Keep the China-US Ties Afloat? - The Tanzania Times",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObmFGR2ZIeWt0LTRLMDY5MUJLMllFeGFLV053U3VxejQ2dEVYa2xvT1hkMXMtUDdvajNxaDRKdlVpS09BaXV0U3hTRWlULW82RlBKcnVNNy1iT05oTUNSZ1NodklYOUNIQmd0bG0zSkJpSVNRVFlsbjRUNkhmLVh4eHBOQXJGWE51VWNQVXp3RVd1RzU0Z0s0alI4ckl6cm8?oc=5",
+          "source": "Google News EN",
+          "date": "2026-12-24T18:37:15Z"
         },
         {
           "title": "Mainland urges DPP to abandon 'Taiwan independence' ambitions - China Daily",
@@ -501,16 +501,16 @@
           "date": "2026-12-23T06:12:53Z"
         },
         {
-          "title": "Meta智慧眼鏡踢鐵板 蘋果新品傳有相機卻不能拍照 - 壹蘋新聞網",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTFhPWExtU09FTjNuMWJ0bC1rbUNXTmdJTG1YbWxSb2hqMlVLN29weUVINHFWeFBYMl9zZ3JpdWNOU1dHaFJIVkFQZjd3YTdtNEZtLXlTLVVnSUJSVmJwSFQ0V0FuUUtEbW05YmdwdUdoU2tTTGZMVVBwQWl6T0dadA?oc=5",
-          "source": "Google News",
-          "date": "2026-12-25T08:53:00Z"
-        },
-        {
           "title": "2027 Apple新品懶人包：18款蘋果新品上市時間與春夏秋發表潮整理 - 瘋先生",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rWWpqNG9IM19xTnJzMTFwbngyVDZfSU5pU2NwclBlbThncGtrZFhTSklpVjlhUzFUc1VSUDJ5UE0zdWxyQXdYUjhfV1BEWXY5Z042d2ZFZw?oc=5",
           "source": "Google News",
           "date": "2026-12-06T08:00:00Z"
+        },
+        {
+          "title": "Meta智慧眼鏡踢鐵板 蘋果新品傳有相機卻不能拍照 - 壹蘋新聞網",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTFhPWExtU09FTjNuMWJ0bC1rbUNXTmdJTG1YbWxSb2hqMlVLN29weUVINHFWeFBYMl9zZ3JpdWNOU1dHaFJIVkFQZjd3YTdtNEZtLXlTLVVnSUJSVmJwSFQ0V0FuUUtEbW05YmdwdUdoU2tTTGZMVVBwQWl6T0dadA?oc=5",
+          "source": "Google News",
+          "date": "2026-12-25T08:53:00Z"
         },
         {
           "title": "蘋果突襲推出5款新品！(RED)經典紅回歸　台灣即日起開賣 - 自由電子報3C科技",
@@ -531,16 +531,22 @@
           "date": "2026-12-20T23:11:00Z"
         },
         {
-          "title": "Apple 全新可觸控 MacBook Pro 發表，發光蘋果標誌也跟著回歸 - INSIDE",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORC1SUHlQTkJhYjZPOEkwLTdoSERGX0lrN2ZmSGdtMEI0emFjSFpRWE91eDdiUzBMVkpfNy0tZ0dRTVdmMkRybnVmUlRBUHdkV1B5RGNaYWpzVF90THdpMTB3MjgyT0FUTkttWTFKR29ISVJDNXlqdjB3UEtyVkVfNGltbDJ2d0c5YzEzSUlRcFo4a0ZwWUdqN2dIVFJiSFljVkplc2hnbw?oc=5",
+          "title": "2026蘋果秋季發表會懶人包！iPhone Duo、iPhone 18 Pro 等新品亮點一次看 - 遠傳電信",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWjBvdFl1aXp4NElKRWMtWHRVZ1NMZlpfSlN3b2ptTHFhVlNHRTRkNjdzcDNEMTA0a01LZENTQW51VGFiS3NwdjZ4RWVFZWcwM2R1WVdCdC1fSlo0OHNtM2U3S0g3QVBVeEJfdUd3dk5yTVdNZWJfbGEyX0poTU1TRkJ3?oc=5",
           "source": "Google News",
-          "date": "2026-10-29T07:00:00Z"
+          "date": "2026-09-15T07:00:00Z"
         },
         {
-          "title": "傳Apple 2027春季推出5款新品 入門iPhone 18e告別瀏海迎動態島 - 香港01",
-          "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPY01ZSGY2U3A1ZC1ZbXRMMVBMVllDemJzbVZEZHp2VkxkeGo2akQ1ZFp3OG5DYkpQNHdsRXF1NGt6YmFkNVR4Vl9rLVlFbjJiZDZfTnFrdGhzVFVYQjVwQ1BrUVhiU3p2V0w4eFlQQzUzdWc2U1BVLUo2OHppa1J2SHk0eUY3YzhwakVvZFRtOS1mUnhyaHFWNEEzdEJlWmsya3lMekQxaUVXUlRHMlRNLUJNcXdUVTlscEZoZXlXMTNrVDVvc1dSZ2U3LUhBT2twSmF1d3ZvS08tYmR1OW4yZGQ5cjg0cERzUnJMX0JMTGk2N1ZhV2lWSlVwQmlpdVVzQ0NZd0QzSEVNRnJnamtUUDdJTXl6dV9sMk8zWVBsQWhhWnphblJNLXo2RzBDMFJuc0p0M3pDMkZiVUs1NVA0VEFxTHM4TnVLczhXRGZZVk9xSi1mbWtVd0Z3eWFkbU11bVBLV2d2VEUxSEU?oc=5",
+          "title": "iPhone 20 週年！蘋果傳推史上最大新品潮：一年 6 款 iPhone、4 類 AI 新裝置，Siri 成主軸 - TechOrange 科技報橘",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0UFlqSmdSYXVtaTU4NXhtc0hXMWE2YjRjbkNkanJkc2V6dHd3aVkzQ3J3R3pqcERBYjdKWnpTWng2NnREeEFDZzJiMTh5MkVRQllLa2ZnNHRtVVEwM2RQNWpHNl9CdXNjUkczMWhSUXFQVnhaX014bDZB?oc=5",
           "source": "Google News",
-          "date": "2026-12-21T02:00:41Z"
+          "date": "2026-12-14T08:00:00Z"
+        },
+        {
+          "title": "特斯拉智慧輔助駕駛獲准在台實測、40項道路情境驗證行車安全 - 蕃新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzd0tlSUhPYkRfV1ZQZnBBUHRFWDN5aHFJRFIwWkFfaXhpOVpaVl8zTEpzNHhMb2UtQlBVazMwUkhqa1RCZzhDY2gzbWJhdTlEelE?oc=5",
+          "source": "Google News",
+          "date": "2026-12-25T14:22:48Z"
         },
         {
           "title": "韓國電動車均價3年降13.4%！特斯拉 Model Y 價格跌28.2%，比現代 Ioniq 5 還便宜！ - JUKSY 街星",
@@ -549,16 +555,22 @@
           "date": "2026-12-22T10:41:11Z"
         },
         {
-          "title": "FSD 在臺更名「TAD 智慧輔助駕駛」，特斯拉公告將正式啟動道路測試 - DDCAR 電動車",
-          "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNa2dWZkhTX1hFUXg2MTJzSGg5bkh0NDNRNU9qQzhXUlZEYm5uSWJ5RTdtcTRwR0dKd1pEUTFBQldCOFFfekdacmlJZjZsZ0thRUJyZ3BaRjY4SDE1eXppeTlETHk2dHZYWW9ZRlZNWlNZUzdMVS1yS1hqUnJGYjRXSFVBdHdGcDhodHZ6dkxGbDh3dkVVV1lYbFZfX0VaNjc5bmdBTXN4OWNCWHFmYlJudGE2ZlpULW1VekZGaEQzaXNyRUYtMVdhM1pZUldyUlpSeGpPbFFsM0NJbGE1NV9fQVdfWUJDSFZ3VmpPWldKTThwTjJpcnVEYlphN1N0Znd6SUVFc2NobkFFLUJ4Ty1JcGJPMllGSTZ2b3BsMDQ4R3FuNkZZcmZ6RVMySklXSDVscGRzUlVZWGxDSHpEaTBrU1JaZ29FMlRLQ1E5YUpfcVBWZ05DTWliU2lzRVloamJQMG9IZ3dUMUc5XzFrRHhzdTBQa0t4c21teEotTDZOSmNIeHBjdVJiS1Vzd3hlNlFQTEFSWXBfeml0UENHbURrSVotMm8yZFRSem81RkFvRmp6Zw?oc=5",
+          "title": "FSD 在台更名 TAD 智慧輔助駕駛 Tesla 今公告將正式啟動在台道路測試 - 經濟日報",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MaTVFaE4tUE9YQThfTnRhckRyTVhXeXhJYjdNOG9FV1hsOTFiYlN2Nlh5N3lsS2std1BiX3ZxUzJUTjY4N3UwZFdYTUxRblpLWmdDYkpmZG1yUdIBX0FVX3lxTE12amo4bW84ZF9Jb2xwY1VwMlZBbzJ1RGx0dnJjeHFLZXJkNXJmYnpFTG1sbzIwc3RVa0R4T2c1bWh1OHpRaWNLblFlcnVvUWhsaXhUR3Q0d2p4MWdGcldZ?oc=5",
           "source": "Google News",
-          "date": "2026-12-23T03:30:00Z"
+          "date": "2026-12-24T07:22:52Z"
         },
         {
           "title": "沒方向盤、沒煞車踏板！特斯拉無人計程車開賣 私人Cybercab首交車 - 自由時報",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwOWpfdXl6ZXJJMFBKMUdpSFpTUUhDTnl5RTh4MFlaUE9YNk5wa056VlgzUnoxeDBDWlg1X3k3b3pPRUxKWkNMbjNCeEhiSFhaY3lKX2dvUUhPU0FOdHNFTDF3ZEkxZ9IBa0FVX3lxTFAySldRZUdpUVhoRWpUXzAyUlBfbEZONHViM2lUZEp6WmZkUWswNk5xRmpRWXkyY2VIaHlCa095V2dNLUlEc3hRemt1cXRaZ1FmVFNPcmwwUDhHdkczUXN6d183dHlDZUNEZ3hV?oc=5",
           "source": "Google News",
           "date": "2026-12-24T00:16:48Z"
+        },
+        {
+          "title": "FSD 在臺更名「TAD 智慧輔助駕駛」，特斯拉公告將正式啟動道路測試 - DDCAR 電動車",
+          "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNa2dWZkhTX1hFUXg2MTJzSGg5bkh0NDNRNU9qQzhXUlZEYm5uSWJ5RTdtcTRwR0dKd1pEUTFBQldCOFFfekdacmlJZjZsZ0thRUJyZ3BaRjY4SDE1eXppeTlETHk2dHZYWW9ZRlZNWlNZUzdMVS1yS1hqUnJGYjRXSFVBdHdGcDhodHZ6dkxGbDh3dkVVV1lYbFZfX0VaNjc5bmdBTXN4OWNCWHFmYlJudGE2ZlpULW1VekZGaEQzaXNyRUYtMVdhM1pZUldyUlpSeGpPbFFsM0NJbGE1NV9fQVdfWUJDSFZ3VmpPWldKTThwTjJpcnVEYlphN1N0Znd6SUVFc2NobkFFLUJ4Ty1JcGJPMllGSTZ2b3BsMDQ4R3FuNkZZcmZ6RVMySklXSDVscGRzUlVZWGxDSHpEaTBrU1JaZ29FMlRLQ1E5YUpfcVBWZ05DTWliU2lzRVloamJQMG9IZ3dUMUc5XzFrRHhzdTBQa0t4c21teEotTDZOSmNIeHBjdVJiS1Vzd3hlNlFQTEFSWXBfeml0UENHbURrSVotMm8yZFRSem81RkFvRmp6Zw?oc=5",
+          "source": "Google News",
+          "date": "2026-12-21T02:27:00Z"
         },
         {
           "title": "Tesla台灣：將啟動TAD在台道路測試預計明年首季完成| 生活 - 中央社 CNA",
@@ -577,18 +589,6 @@
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0eFBRVi1Tdlh6cWRiYmxJYmdaRlVKa2lYU1QzRVZWZzJwdFdlYUJod01RZlRwWGMtLVBsOXlzWGZZZHFsSHQ2a1RmMFc3QXVoZ2YzaGRGUzY1cVc5cU4w?oc=5",
           "source": "Google News",
           "date": "2026-12-24T02:20:30Z"
-        },
-        {
-          "title": "Tesla 首度向一般消費者交付 Cybercab，售價不到百萬、每月仍須訂閱自動駕駛軟體 - INSIDE",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtTVdib3lQd1dHQzItNlI4dFFaMUhvQ0k1Q2VRa2E4bmtTSG1ZZGUwa1BWM0tSb1ZYaE1GOXhoWWNmNUg4UlhfM1hLaHRneTlFUnFaT2gtc244V1lBX051dW5HX2Z0ejRGN1BvM0RzeUVvQ2NpRkpxNkpTWWk1Zw?oc=5",
-          "source": "Google News",
-          "date": "2026-12-24T05:02:38Z"
-        },
-        {
-          "title": "Tesla Model S、Model X告別車壇！特斯拉為何先砍雙旗艦？｜電動車大洗牌：下一台怎麼選 - Yahoo - 汽機車",
-          "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOVU8tY0ZPa2NVeWJtMm1jZ0RZOHg4RjU3bHAyQjYzRGpvalFpMFFhX1R3N1Y3dDJMZVFINlVfeEVDbGJ2YzQ2YUt0VXl3dGYzMjBzV0haVVBHSF9FbFlaZWp1X3ItS0VvdlVDbElYOThTb1J6c2xWaDBrdWdWbXhweFlkVTdLUnV4bmt5S09hNnJrVk5WN0o4UFpQZkp5NHlSbUE4cm9TVkx4SlJSdHRnOGVzcWY1NW1GakFOX3diQlMzbi1jMTJ1cXpxNjVpS0o1QnlFTnRvOXRBMFBEVjVIRElHZ2tyM0JkQVo5aVNQT0RpQ2Nocm4tNWdpYUZpLXd2aXV2Ukl4QzJzd2U3TkdEQ2hVeDFPa3Roc0ZFVC1fWGN0UDl3S0dnRHVYQ096eHdjVzJfY0xpSkMtSUJqM2w1QjcwLWVtRGpwSUItQVdTLWtabUhtQVhKSGVrUFlwa0ZfTUM0b09YTHJNR1JoN2lIZVlRNzFlOHczYVplc2hobHpvbUF6MGJ3dVNZN0ZEa1gzU253NHV3?oc=5",
-          "source": "Google News",
-          "date": "2026-10-28T07:00:00Z"
         },
         {
           "title": "四大科技巨頭 2025 年用電排放增加二成，Google 年增 37% 居冠 - TechNews 科技新報",
@@ -615,16 +615,16 @@
           "date": "2026-12-04T08:00:00Z"
         },
         {
-          "title": "科技巨頭罕見聯手 輝達、微軟、Meta、Google與OpenAI共同捍衛開放權重AI模型 - 鉅亨網",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KMGJRbjRiY21Ta1F6ekNuYU00OWF4YVdXV2ItclNGVkszZEl2OWt0a3dwUjc4QVNza3phS1FUMHBiNnpTS19NMkZ2OTR6YjQ?oc=5",
-          "source": "Google News",
-          "date": "2026-07-27T07:00:00Z"
-        },
-        {
           "title": "微軟請6萬員工「自願離職」，科技巨頭「裁員衝AI」的趨勢有多激烈？ - 天下雜誌",
           "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwdDduY0FQRmNxX0hZdnBqWE5YNk56ajBlQ0s5VkNnNWhfNWZxMTRnZ05kdDRmcTh3TnBjQUxpMFBVZ1p0aGFXNl83UThyZw?oc=5",
           "source": "Google News",
           "date": "2026-10-27T07:00:00Z"
+        },
+        {
+          "title": "科技巨頭罕見聯手 輝達、微軟、Meta、Google與OpenAI共同捍衛開放權重AI模型 - 鉅亨網",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KMGJRbjRiY21Ta1F6ekNuYU00OWF4YVdXV2ItclNGVkszZEl2OWt0a3dwUjc4QVNza3phS1FUMHBiNnpTS19NMkZ2OTR6YjQ?oc=5",
+          "source": "Google News",
+          "date": "2026-07-27T07:00:00Z"
         },
         {
           "title": "美股四巨頭 | 2026 Q1 財報速覽｜微軟、亞馬遜、Alphabet、Meta 雲端與 AI 數據一次看懂 - 口袋證券",
@@ -669,16 +669,16 @@
           "date": "2026-12-07T08:00:00Z"
         },
         {
-          "title": "馬斯克是台積電下一個貴人？張忠謀兩度做DRAM受挫，近40年代工模式迎來新考驗 - 數位時代",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Fc1RIYnlkd3hwajN3VGlIQUZia0NEVTBDM2JkbXVSOUVJZEYwUjdTZThQNXJ3QUo5MXBGS0hSTjU3VzNrc0Q3YlRIMEVSMnY3SnlpZWZiSEM1Tmx5U1l6WF96a1dBajAwWjBTYVU4ZnlkVkk1ejltdHE1N1p6SWc?oc=5",
-          "source": "Google News",
-          "date": "2026-12-22T09:14:00Z"
-        },
-        {
           "title": "想轉戰半導體業？台積電明年徵才起跑 竹中南開放跨區面試 - Newtalk新聞",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55ZmlmcldqcldtYnMzR1RsX3dzZ0dfNzVocnJUTmpuUHZ0OW5DaXNoY0pTSWtHbFpJeGJYR3VLVUladl9rZEoyaGlyZGstZ2hBOHl2WEZNdXhKWHc?oc=5",
           "source": "Google News",
           "date": "2026-12-14T08:00:00Z"
+        },
+        {
+          "title": "馬斯克是台積電下一個貴人？張忠謀兩度做DRAM受挫，近40年代工模式迎來新考驗 - 數位時代",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Fc1RIYnlkd3hwajN3VGlIQUZia0NEVTBDM2JkbXVSOUVJZEYwUjdTZThQNXJ3QUo5MXBGS0hSTjU3VzNrc0Q3YlRIMEVSMnY3SnlpZWZiSEM1Tmx5U1l6WF96a1dBajAwWjBTYVU4ZnlkVkk1ejltdHE1N1p6SWc?oc=5",
+          "source": "Google News",
+          "date": "2026-12-22T09:14:00Z"
         },
         {
           "title": "台積電1.4奈米導入AI設計套件 晶片開發時程有望縮短33% - 科技島",
@@ -687,10 +687,10 @@
           "date": "2026-12-02T08:00:00Z"
         },
         {
-          "title": "META_TITLE_QUOTE - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xUkhVQWwwajZlWkxJNzUyWVB3bWZoazBrbGVaS0RlMjRaVVdBaGtOajVZYmU3cXlGZUkwUjVWbk5hU04wN1hjYUU2UGM4Zw?oc=5",
+          "title": "April earnings update: Apple, Meta, Alphabet, Microsoft, Tesla, Netflix - CFO.com",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU3ZZczc2X2Ywb3Z5aHVnVUFaaDJXTzZEa1BqLVY3OFJrT3BESUJLVzhfWWZjdm1oS2piX2M4OHFIVzNyeXpFQ1lFUG1EYW00WDVzVGljOXdwYndBZU8wcllfNjJJRi1JVXB0RTZ2LUFWbEVfTGtOSmo4YmI2N2ExUkN2NUktM3hMTEpHVTRES3J2VkR4X3BUTXA2VWFIQ3c?oc=5",
           "source": "Google News EN",
-          "date": "2026-12-23T09:28:48Z"
+          "date": "2026-05-01T07:00:00Z"
         },
         {
           "title": "Big Tech Earnings: The AI Boom’s Biggest Winners and Losers - MarketWise",
@@ -699,10 +699,16 @@
           "date": "2026-08-06T07:00:00Z"
         },
         {
-          "title": "April earnings update: Apple, Meta, Alphabet, Microsoft, Tesla, Netflix - CFO.com",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU3ZZczc2X2Ywb3Z5aHVnVUFaaDJXTzZEa1BqLVY3OFJrT3BESUJLVzhfWWZjdm1oS2piX2M4OHFIVzNyeXpFQ1lFUG1EYW00WDVzVGljOXdwYndBZU8wcllfNjJJRi1JVXB0RTZ2LUFWbEVfTGtOSmo4YmI2N2ExUkN2NUktM3hMTEpHVTRES3J2VkR4X3BUTXA2VWFIQ3c?oc=5",
+          "title": "Google, Meta, Microsoft, Amazon, Apple earnings: What to expect - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcDZkSFAweGgyODNPUEtfQzlVZV84X2VzUlNZRGZIWHQ5ZmZvZU9HdFhURmpfeERZWmVVVkFwUFg5TWE5R1d4a3VUXy1KNm04eVkzV1Y2S1NOcnBqbFB2RVZaLVJwNUZXSk9ySjJINzBaa0hfNy0yWlJkNjQzSkxramk4b2VkRHp6bmltRHEyNUZYdU40TTQyZFc1YnRCUWozY0F2M3UzeTM?oc=5",
           "source": "Google News EN",
-          "date": "2026-05-01T07:00:00Z"
+          "date": "2026-04-27T07:00:00Z"
+        },
+        {
+          "title": "Tech's massive AI spend is under scrutiny ahead of earnings. Here's what to watch - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfTXBFdFVkdnJ6WUU1N2owZjFMQTdqbG5oaVNDVTlodi0yNHE4cG8tSmI4S0VubTRVd2dqS3UwcmM5NjRnSEQzWV9Ec0xBNEZQRTZKSFVnSVhLQVppdHZ6eUJ2V1BJa3o4b1Mzd3hESFMzV0dfcGhr0gF8QVVfeXFMUGdmZFZleS14cUdSRnN0d2IwVFZQdWNaMFlrYjBPOWhqS1NfX2ZXVkZ2bGNPbzRWNVJBVTlBSlQ5OXZnc0d0akxkdEZ2Zkl0bFJmd21vZ3A2TnFjU2VteVYwZTliZ3E4ajBDWWkwb01PUWM3cjF3V25NeGYyZw?oc=5",
+          "source": "Google News EN",
+          "date": "2026-01-27T08:00:00Z"
         },
         {
           "title": "Big Tech earnings slam into a market in revolt over AI spending - Fortune",
@@ -711,16 +717,10 @@
           "date": "2026-07-26T07:00:00Z"
         },
         {
-          "title": "XLK Does Not Own Alphabet, Amazon, Meta, Netflix or Tesla. Three Stocks Are 35.87% of It - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWWQ0TDB6c1NKVUg4NWdvRXJCVjRMT3VxU2RCS0pPUFR2U2puaDZwei1JTGloRmFFZnM4ZkpQaTJrOEhHLUJrbkdQa2JBbDdlYzdFVmN4dHVrU3B4bUtqNXdwUUlLLWJabHJ2UnRWM2doUnZtdEpmcHR6aGprNHRoeUZHdXhDYVRtT19FSW5vU0hJSUtkOGZ3RDlvODZqVV9fS2hlMExOaGJxbGxBQTFFc3kyYk1Sd0hra3hNWU11YXNUSGp4ajZUZEJwOA?oc=5",
+          "title": "Google and Tesla Headline Tech Earnings This Week - The Information",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUldtWFVTU253dFBNbTZZbjR0OGlfcENrWjdtdzBDdUlWak5pRVR4Z2RnTFhhcW5Ld01pT0NWWDc1Mk0yNk1SQ0hFQ3RiZDZxbFFpNkdoOE5ZMFRHQzAtLXRaeDlEWHFoOHp1cTl4MzNLSG5NSUxjeEwwQ19nRVNnd204UWw4M3FRRW5ZVHItbDJheHU2eXVwUzJxREs?oc=5",
           "source": "Google News EN",
-          "date": "2026-10-06T07:00:00Z"
-        },
-        {
-          "title": "Magnificent Seven stocks shed $2.2tn in Wall Street tech rotation - Financial Times",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbUVyX2t2bEFsWDNOYUxxMUwydXMtMDMzd0t3Y0hlbUlyUWdqX2E5b1VOR0Y5dnVJZm11cFgwYzhDU0kyNzdic1MzM2NpQzE0TU0tOGZGMHlseWlQRWtzVE5pT2w2VTZjTjBaUnRqZ0pzQlE4YU92a2NBMVR5dVRTZGtLOVA?oc=5",
-          "source": "Google News EN",
-          "date": "2026-06-29T07:00:00Z"
+          "date": "2026-07-19T07:00:00Z"
         },
         {
           "title": "Earnings Heat Up: Apple, Microsoft, Meta And Tesla Headline - Forbes",
@@ -729,10 +729,10 @@
           "date": "2026-01-25T08:00:00Z"
         },
         {
-          "title": "Microsoft, Meta, Apple and Amazon report earnings within 48 hours on July 29 and 30 - PrimeXBT",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWmpGa1ozM3hLTU5sUFVzSUdVZFAyT2xlZGpULUNmTFA0ZG55QkV5S3laNV9PYWd1eHBkZ2NvN01vdGpTTjZPNTE2bkNHVW4wTjVKZG9KbmVfNUxhckZEUHhqcVpVY0czblVpNHZRMi1Oay1BRGZQTzB0SWdHcGRmV05qbUJ4bVFzYks1YWVoVXctWVJ4UXkxNzdiUzNlMERlOHpxbjJ5UTdoMlU?oc=5",
+          "title": "XLK Does Not Own Alphabet, Amazon, Meta, Netflix or Tesla. Three Stocks Are 35.87% of It - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWWQ0TDB6c1NKVUg4NWdvRXJCVjRMT3VxU2RCS0pPUFR2U2puaDZwei1JTGloRmFFZnM4ZkpQaTJrOEhHLUJrbkdQa2JBbDdlYzdFVmN4dHVrU3B4bUtqNXdwUUlLLWJabHJ2UnRWM2doUnZtdEpmcHR6aGprNHRoeUZHdXhDYVRtT19FSW5vU0hJSUtkOGZ3RDlvODZqVV9fS2hlMExOaGJxbGxBQTFFc3kyYk1Sd0hra3hNWU11YXNUSGp4ajZUZEJwOA?oc=5",
           "source": "Google News EN",
-          "date": "2026-07-26T07:00:00Z"
+          "date": "2026-10-06T07:00:00Z"
         }
       ]
     },
@@ -788,12 +788,6 @@
           "date": "2026-12-10T08:00:00Z"
         },
         {
-          "title": "油價反彈重燃通膨擔憂，現貨黃金再度失守3,600美元！恐創2013年以來最差年度表現，跌跌不休何時才到頭？ - TOP1markets",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLTRKbE1sX3RTUXEzRkZucHd5T3lMS2h1ZldEMWkwRFBkaVZSTi1neVBjaldZVDdOLVd5aWttakxXd3ZuZFdFcHBFb05GNEVGemQtR05xckZTMzN5Y3lPQ1lsRXMxTkhDM2hxVUswb25xX3RtVlY5RzItRzI0OVdVOElqUXM1enpYRHg5cXV6VXREcEQtOEVVVFFfWWZaNkk?oc=5",
-          "source": "Google News",
-          "date": "2026-12-22T09:50:44Z"
-        },
-        {
           "title": "【即時新聞】黃金(XAUUSD)期貨跌破3600美元，油價大漲推升聯準會升息預期-川爺講美股 - CMoney投資網誌",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOWFUeFN1cm81a1VMRWdkWU5aN2lMc0tqYV9iNDhCZnBoam0wNnpzUWNuSTNyRnBLU3VoQUZOSnhzUmRiT2RjVkhCZ0JlakNrT2g5TjRjSXAwcDFncjVQVEdXWmo1akFBemZXOGsxOHk5NWNPdW11bHFnMXBQbmJ2azh1aw?oc=5",
           "source": "Google News",
@@ -836,6 +830,12 @@
           "date": "2026-11-18T08:00:00Z"
         },
         {
+          "title": "中東油輪遇襲推升油價 通膨升息擔憂拖累金價週一挫逾 1% - 商傳媒 - SUN MEDIA",
+          "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxPUW55TDdYVDAzRFB6ckdGQ3AwbEZncjlSQXlOM1JGSDFaRWR5aWVsdUtPVXlDcklaY194ZTZ0cllJTDI5Z3lZR0RpWVhHUC1IVGlIV01kajJHV21TczBvVlhpQ0FaVERlMlE5WnR3emlGaU8tMGxVclo3SndXRnhOamUyN0lES3VoZ3VyWHFnOWJJZWR1V0VLQkZSaVpXLWx5cFNvc0d1WDVCNVBRb1FZVk1rMFFPNENoRzVQYldaLTZSNjlJTk5sZE40UXd4d0VuQkhVcWh5VWZwNTNGdVlQSlhFNklKTFpoSExrNE92ZnZvWWhqcWlSUFB1SmdrMDN5OXZRUWlPelZJdVRaNjlteEk1NkVSdHgwSHFlNGxiUVZ1TlJocUVsNXp4OVZJMVpSbzcySFJKUktRVFNSQlRGdkRHUmx6NmpYMnppclk0ejUydVN1YjltakRHWldzbWxGb2QyMWktTVVxMHhZejVseHdpcGk4RGYwbms4MnMtV3FPdkVYMVZQZHlMRlI?oc=5",
+          "source": "Google News",
+          "date": "2026-12-14T08:00:00Z"
+        },
+        {
           "title": "衝突擴大！黃仁勳領導力遭質疑——風投喊下臺、經濟學家建議閉嘴保信任 - CMoney投資網誌",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa3V2YkZBN0dRenZGZUFORTRpOVh6UFB0dlFMNGZVUHI5LWtkc3pENGtmdWk0NURsZERLVUZ6ajdibnNsbnUxMUszNEhHRXg0WW1HRnZnOVRlZm1pamRTcjRxN0J0S3dQRzQwa1Z0bjRwR29EMTBUYmRNQU5QWU15cUhTeGFSd3NmSEo2cUhB?oc=5",
           "source": "Google News",
@@ -866,6 +866,12 @@
           "date": "2026-11-22T08:00:00Z"
         },
         {
+          "title": "美債殖利率創20多年來新高⋯美股、台股都受影響！美債殖利率怎麼算？幾乎沒有信用風險不等於沒有風險？｜看圖說股市 - Yahoo股市",
+          "link": "https://news.google.com/rss/articles/CBMi2gVBVV95cUxPZ0NtWnhHMF9kVUxrMDNtY3lPZ241WGhJTE9MVkhvU3V0RlJIQVQ0XzZvaHhQQjhBcUhpOE5FS1d1cXNIZXJ0UXFJNUJoSHBzNnBqT0lMSzl6ZlhKTE9KZ2c2RGpjR253VzhrVE50OWNma0lqeGhURE9WQ1Y0VWZPTjhrOUxCVS1KUjI5VGpCUXczQnhmRnl1T19kdXpEdHV4aUhza2JmY2FORnN5cmZpZjBBMVZOVXduVUNsd2FCU0RMV1lfd0xQQzNTYzFoV0REbURtRE1JNWpucmNpdE1yWUpWYVVtbzNPZEVvdm92eG1RdFdZM0g3WGxoUzlMWkhJYlFteXNxWFh4Y2tBUEJHanJfX2ZkU0Rlc2dtUGxaa05Wa010TXRVSVUzcGMyc29XNTA5Y0Fyc2tWWTkwT2dySHlDUUE4dDdLWlpRZnA1N2pPQ2ZOSlVaWjhNWWNFV1doUWdJWXlKVXhwMm1HcnJyekhjU0lBbFhfbm5lc1o1RDBkUXQtcEE1b0NYWEkwOWtYdmZtWmljVDFfeFhGdWJEVHhsUnByZUx5cFQweExNT1VuckhDT0gtOXhySE5QUDRfRXZkRUtCS0NjTlBoT1gzWEZNRUR6djhMZDgzMzc1aDVTMF9GNVFFcUdmZkMtMXpXakFGMTltbGFIUWJjODlteTdCR1JIRjRxTEJmcms4Q25iMEpZS05jdDluR1F6NTBKYlcyVnh6MmRsNmUtXzdoQ1Q1NnNpZ1FxVWhiQ0ZKTnFHQVJKeTFTbzd5ZWNhcnVtbXNpdUZHRnAzaHFqRkNqZFczSzNzanhQX3Z5ci11NHRkNWtGbjRPMHRkNmZKbXlSUExCc0lSZ2UzWUF1c2JSc1I1dW9seTdjcXJMT2xXd0pOMnZfLW5ibk5LYmdYQkJFVHBXX1NUcVBxdEpCMTJTazFPOUdWTWdHTS1zQlF0Ym5sMXpMVFpJLWhB?oc=5",
+          "source": "Google News",
+          "date": "2026-10-13T07:00:00Z"
+        },
+        {
           "title": "2026 下半年開局震盪：台美股投資人6 到 7 月必看的8 大總經事件｜股市話題｜豐雲學堂2026 年 12 月 - 永豐金證券",
           "link": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxORmFxM3RLMFNPQXpOY0pzeVpmcUo2VDJ3Y2plZ1l4NUJRNHlkVnNWbkV4ZXoxd19HUDlVNGNmR3F4RlA4SnEzeEtaeEdVaVdWVDU5dlQ1SlZrdjlQb0ZpVTBfZU5qS2pndUx6UGJDX19JQW5mTmhHOTRjVlBWVGxOUGlpamd3dlRoeV9VYi0tUHNvLTRFbVZjTldKQ01ybFNZeVZtcGNta25pNU9IYU5SVTJubWlzMkRPVGdFZTIwcjB2VG5fUW1uLS00WUQzSXFKN0pFdmtFWFp5MUlKdnVIVnZlbXgxV1lZdTlRc3FlRkNzVXh2QlBFR0FhMlNjUDdRTnZLWlpLTDZWYjhWeUg1R0o5ZFBlUlZ2cGcxV0ZqQ3F1emM4QVJBV2E1cW5Ra1I2VUpkY21BS1Y1SkJRdW1ncUpOcVhTQ2JMeV9SNjAyT1NTckRxU3JVY19pbm1qUjc4V0pPOVZ2aHdaRHhwakRNZGtwcmhWeFJrU09IdlNuNk9BSnMwNXh3MjFoQ3ZYR3lQUE5OYXh5QUI3Z0RCNVozSXRtbW5VUDIzUmRwWUVzSEFQQjhPX2ZmcnNpTEh0TVFUNVVPemJtZWJZZHFSOTZxR0l5LWFnQQ?oc=5",
           "source": "Google News",
@@ -878,22 +884,16 @@
           "date": "2026-11-06T08:00:00Z"
         },
         {
-          "title": "台股跌跌不休今再跌破42K 殺不停引恐慌！證交所信心喊話 - TVBS新聞",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81c29jajAwLWxwUTE3TU9jREs3Y2hlbTFDLWFJWU5zTnFPdXctYU5xYXVDV3BQd2hmSm9OYXE1eDdYTEJhemJSdE5fT0p5ckk?oc=5",
-          "source": "Google News",
-          "date": "2026-11-05T08:00:00Z"
-        },
-        {
           "title": "比特幣即時價格與走勢圖（BTC）｜比特幣行情與報價 - ThinkMarkets",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50a0RhQWhpOU5jR2JWcDhDd200dWgwa2FNQ3oySllOdUFpaTdSaHNwU05NbmdSMXpJX0dzSnRrbDJsMlN5aWJMVU5md2VKV2hjWHU0WVlKektqSlZXbUF3Z3d4RjZiRV95eVlpMQ?oc=5",
           "source": "Google News",
           "date": "2026-12-22T08:05:32Z"
         },
         {
-          "title": "創2010年以來年度最低，比特幣網路2026年累計交易手續費1036枚BTC - 鉅亨網",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85LTNOSjlNMzlldUVVMjJUOGVxLTlMZkoyc0ZfS0UwSXN3ckVva2hYSWlYNEhhVmhPR1M2SnVoUTFpNEhaendQODhRMTdReVk?oc=5",
+          "title": "比特幣持倉增長近490%，Strive從一家前20大財庫公司升至全球第二 - 鉅亨網",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95enZTM0xuNFRta201MDJhNFU4bldjX3lZZlpVdkRjWnp2aEpzZEdBbXdPOFMwaU9jR1ZLTlU3cTBrampCZllXRUNxX0NmODg?oc=5",
           "source": "Google News",
-          "date": "2026-12-25T01:01:04Z"
+          "date": "2026-12-25T09:00:07Z"
         },
         {
           "title": "比特币网络2026年交易手续费累计仅1036枚BTC，创2010年以来年度最低水平 - TradingView",
@@ -902,10 +902,28 @@
           "date": "2026-12-25T00:58:40Z"
         },
         {
-          "title": "快訊｜比特幣突破5萬美元 聖誕節攀上兩週高點 空單爆倉近2.6億美元 - 品傳媒",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UeExpYkw1d1dUZEtvMUpfdFBwUlV2dGlUS3M5ckdQaHRNVUdMRkxDTmNzT0MweU1TeEFmMXpoejNzZ21yanFEOGJXc1FkWXM?oc=5",
+          "title": "比特幣反彈突破5萬美元，2026年仍累計跌超40%！未來走勢如何？ - Mitrade",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EYzlBSVdmRDRaWHU0cXZfOEotdkJmZ3FHZFdjOVRPLXNVQzVPRkhnRFBYRTBLVzBkY2dKS3ZiSnpfR3Q4OWRRelpsVVoydFdmRkVxY0U0TFFPcFUweTk2cG1FRmx2Qno4Tkp1QjZZVWwzUnNhenc?oc=5",
           "source": "Google News",
-          "date": "2026-12-25T09:49:44Z"
+          "date": "2026-12-25T09:54:31Z"
+        },
+        {
+          "title": "AI 驅動的加密威脅主導比特幣 2027 年展望 專業人士看好這項頂級加密貨幣未來走勢 - Business Insider Taiwan",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3TkpwTDJzVWc1WUktNlhFN3I1TTlsYWJWaFF5cXFoQjlDbXNNanBoVV91bkhEMjRkX2EtRm5Ga0JTOERFQmhUUnUtY3pWSEdpd29tV1Z5MA?oc=5",
+          "source": "Google News",
+          "date": "2026-12-21T16:44:44Z"
+        },
+        {
+          "title": "比特幣再叩 5 萬美元大關！ETF 資金回流、美股聖誕休市，近 115 億美元選擇權今午結算 - 區塊客",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNUdCQUNwVjNZdGI3a0FGaTczOV8ybVdkbUdUUVozZTVDeHVBSk5GMVhoMk8wMl9ubkl3ck0yeEdBSVdFa0VpemdMeHhxb0xPSHlEcmZhbXRMOGw3bzhQeTdDNjJxT25JU2t0ZHhfNk16ZWJCdU1rUFlxSTI3N2dGcGhTd0Y0XzE4cktwLUNrdlhGMDlqclZuUFV3?oc=5",
+          "source": "Google News",
+          "date": "2026-12-25T04:25:35Z"
+        },
+        {
+          "title": "一沉睡超15年的比特幣地址轉出50枚BTC，可追溯至2009年早期礦工 - 鉅亨網",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4bUh0T0wyTVQ0YXhlNnJVc0htZ29fM0tXWUdLV1FhcTU2U1RhSV9qMHh3Nk9ZcDE3Rmpib2MxRzlJZl9UX1dqRURGS0Etb0U?oc=5",
+          "source": "Google News",
+          "date": "2026-12-25T00:30:05Z"
         },
         {
           "title": "MN Fund創始人：關注ETH/BTC 0.030–0.0310買入區間，看好2027年山寨幣行情 - 鉅亨網",
@@ -914,28 +932,16 @@
           "date": "2026-12-25T00:00:22Z"
         },
         {
-          "title": "超110億美元BTC與ETH期權到期，占Deribit平台兩大資產未平倉量四成以上 - 鉅亨網",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WRzBjWjJQcWVIbGRERXhIQkl0V0Q5bzdjM0QybFdVbVV3TFRjdm9SZk43UjQwSFFTQm92Mm1oRmZOU0MxSXVrTGNYbTBNbnc?oc=5",
-          "source": "Google News",
-          "date": "2026-12-25T08:00:31Z"
-        },
-        {
-          "title": "鉅亨買幣速報 - 比特幣(BTC)24小時成交量超過15.12億美元，BETA(BETA)24小時漲幅達64% - 鉅亨網",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0OU1OWTJXVi12eHpVQVBkQTBOUUlOTUNaUnBPZVBwVzM0RjdXN1dTeWRyeDFiTERLOENKdVAwMndnSURyek5qeTZjUFBtcGc?oc=5",
-          "source": "Google News",
-          "date": "2026-12-25T02:15:22Z"
-        },
-        {
-          "title": "過去12個月超7萬枚沉睡BTC發生轉移，價值約33.18億美元 - 鉅亨網",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qNFdqNDVseHZYa0xKWDcxWjNqVHUybHhkQi0xVlVVaHJuVEZuNTJFZUZmTVhHTkVhSzZ3NXRBaXRwMGlseHVmSFJ3UTVRR1U?oc=5",
-          "source": "Google News",
-          "date": "2026-12-25T02:00:54Z"
-        },
-        {
           "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above the central bank's target - PBS",
           "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY3BOWjVRdkdWa2RReHFIQklVcnNINzlKY1c4S3Y0ZzFZeF85S2NmRUZSazZtcG9rY3FiMldVT2kweWt4UV93aGdYS3gybEN1T3VyajlZUTNhM3pNMzVWVjdvdjBSSE1ueGUtWENVNXZtQ056cE1UelFKcng5c2tyek5jb0pXR2F3NjFRNXVkbjREVzEtN01XbTNEdnVCMGtLVGo1ckpQYnphRUlpYkd6NTRZc2ZtcTdxQlVRQ1hhdmhKZ1BlaGhfclJoZWpWbXM?oc=5",
           "source": "Google News EN",
           "date": "2026-12-23T15:38:28Z"
+        },
+        {
+          "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip - NPR",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdGswVFVYejJ4eWNyckllLWtrVW5WM2dVMFVrTmlTOTFJeVIzenBTb1g5M0NKc3NpZFdyS216amtScXFYQTMyajZlUnBxVVpUXzVmVENkT09ub2FOS1VWVjhmUHkzc3lXZURVQjBVRzhKZUxzSTdhR1liVy1VRVl6Rmt3ejFWbDgxbFF6SktBM3d6YnE2TWE3S2xNYl80NGcta0FzelJpeWdhb0ppS0xfaUctXzJrcktxNEpEN1h1c2lFbFlsUHdZeWtB?oc=5",
+          "source": "Google News EN",
+          "date": "2026-12-23T23:27:39Z"
         },
         {
           "title": "Is the Fed Fighting Inflation in the Wrong Economy? Bank of America’s Credit Charts Raise an Uncomfortable Question - The Dark Side Of The Boom",
@@ -944,10 +950,10 @@
           "date": "2026-12-25T06:01:43Z"
         },
         {
-          "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip - NPR",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdGswVFVYejJ4eWNyckllLWtrVW5WM2dVMFVrTmlTOTFJeVIzenBTb1g5M0NKc3NpZFdyS216amtScXFYQTMyajZlUnBxVVpUXzVmVENkT09ub2FOS1VWVjhmUHkzc3lXZURVQjBVRzhKZUxzSTdhR1liVy1VRVl6Rmt3ejFWbDgxbFF6SktBM3d6YnE2TWE3S2xNYl80NGcta0FzelJpeWdhb0ppS0xfaUctXzJrcktxNEpEN1h1c2lFbFlsUHdZeWtB?oc=5",
+          "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
           "source": "Google News EN",
-          "date": "2026-12-23T23:27:39Z"
+          "date": "2026-12-25T09:26:02Z"
         },
         {
           "title": "Kevin Warsh has staked the Fed's reputation on inflation at 2%—Wall Street knows it may be impossible, but fears scrapping the target would be lethal - Fortune",
@@ -972,12 +978,6 @@
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZmJzYkxwa19MUWhQMTJYbWtYZEs2Zk5LTFUzZmZ3VFQta3F0TGxsbFpZMWN3ZFFJZ1lTRFkxaklIUVhzU0RyUjllQWp5RWk5alhqQTdmSUJXdWFOUlRGQ05ZdXRUcnFCempWSDl4T3JvUjBUSjZtcEN3OXRNNllYYWNtQWt5NGNDeGJQOHJTcEdrTVIxWFE?oc=5",
           "source": "Google News EN",
           "date": "2026-12-23T15:58:00Z"
-        },
-        {
-          "title": "Inflation Remains Elevated, Economic Growth Strong | National News | U.S. News - U.S. News & World Report",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTU5Zdmx1YlA1OS1Qd3kyaXNTU3RVQlU2YzF4UUJyOXVJQUQtQjUxbzl4RFJKXzBvNE9qWWowUWVLLTRoNnFBY2lRVWwwUEhDY0hHS1U3M1FrWjdhZHVJb3lDbV9xRnowcUd0SENyN3pWLUVQaWwtRmlLNm5GcWR1TlZUSzVnUjRpUjJESGM2Uy1BVFdGc1o2U0dpNlpXaFo3VVNVNjJIQlZ0UGk2SHhuSw?oc=5",
-          "source": "Google News EN",
-          "date": "2026-12-23T14:38:00Z"
         }
       ]
     }
